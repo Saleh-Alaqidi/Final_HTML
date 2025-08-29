@@ -1,0 +1,152 @@
+/* ========== إعداد أساسي ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Tahoma", Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.8;
+}
+
+/* ========== الهيدر ========== */
+header {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-bottom: 4px solid #0096c7;
+  position: relative;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+header nav {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+}
+
+header nav a {
+  background: #fff;
+  color: #0077b6;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  background: #0096c7;
+  color: #fff;
+}
+
+/* ========== المحتوى الرئيسي ========== */
+main {
+  padding: 25px;
+  max-width: 700px;
+  margin: auto;
+  display: grid;
+  gap: 25px;
+}
+
+/* ========== الأقسام ========== */
+section {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+section:hover {
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+section h2 {
+  margin-bottom: 20px;
+  color: #0077b6;
+  font-size: 1.5rem;
+  border-right: 5px solid #00b4d8;
+  padding-right: 12px;
+}
+
+/* ========== النموذج ========== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form label {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* عناصر الاختيار */
+select, input[type="text"], input[type="email"], input[type="password"], textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+select:focus, input:focus, textarea:focus {
+  border-color: #0077b6;
+  outline: none;
+  background: #f1faff;
+}
+
+input[type="checkbox"], input[type="radio"] {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* الزر */
+button {
+  background: #0077b6;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0096c7;
+}
+
+/* ========== الفوتر ========== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0077b6;
+  color: white;
+  margin-top: 30px;
+  border-top: 4px solid #0096c7;
+}
+
+/* ========== استجابة للجوال ========== */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header nav {
+    position: static;
+    margin-top: 10px;
+  }
+
+  section {
+    padding: 15px;
+  }
+}

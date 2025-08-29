@@ -1,0 +1,148 @@
+/* reset أساسي */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Tahoma", Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.8;
+}
+
+/* الهيدر */
+header {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #0096c7;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* الأقسام */
+main {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section {
+  background: white;
+  margin-bottom: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  color: #0077b6;
+  font-size: 1.4rem;
+  border-right: 4px solid #00b4d8;
+  padding-right: 10px;
+}
+
+/* قائمة الدورات */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #e9f5ff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background: #cceeff;
+  transform: translateX(-5px);
+}
+
+/* الجدول */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+  background: white;
+}
+
+thead {
+  background: #0077b6;
+  color: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+tbody tr:nth-child(even) {
+  background: #f1faff;
+}
+
+a {
+  text-decoration: none;
+  color: #0077b6;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #023e8a;
+}
+
+/* الفيديو */
+video {
+  display: block;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0077b6;
+  color: white;
+  margin-top: 20px;
+  border-top: 4px solid #0096c7;
+}
+
+footer a {
+  color: #ffd60a;
+  margin-right: 10px;
+}
+
+footer a:hover {
+  color: #ffb703;
+}
+
+/* استجابة للجوال */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  table, th, td {
+    font-size: 14px;
+  }
+
+  video {
+    width: 100%;
+  }
+}
